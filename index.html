@@ -2,238 +2,456 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Joshua Cabrales | Software QA Engineer</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joshua Cabrales | Software QA Engineer</title>
+  <meta name="description" content="Joshua Cabrales - Software QA Engineer with 4+ years of experience in software quality assurance, financial systems, payment processing, API testing, and automation.">
 
-<style>
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+  <style>
+    :root {
+      --bg: #080d18;
+      --panel: #101a2b;
+      --text: #e5edf8;
+      --muted: #9aabc2;
+      --green: #43e69b;
+      --blue: #61a8ff;
+      --border: #24344b;
+    }
 
-body {
-  font-family: Arial, sans-serif;
-  background: #f4f7fb;
-  color: #263449;
-  line-height: 1.7;
-}
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
 
-header {
-  background: #14283d;
-  color: white;
-  padding: 65px 20px;
-  text-align: center;
-}
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Consolas, "Courier New", monospace;
+      line-height: 1.7;
+    }
 
-header h1 {
-  font-size: 36px;
-  margin-bottom: 10px;
-}
+    a {
+      color: var(--blue);
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
 
-header p {
-  color: #d5e2ef;
-}
+    a:hover {
+      color: var(--green);
+    }
 
-nav {
-  background: #203b55;
-  padding: 15px;
-  text-align: center;
-}
+    header {
+      padding: 22px 8%;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      background: rgba(8, 13, 24, 0.96);
+      z-index: 10;
+    }
 
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 0 12px;
-  font-size: 14px;
-}
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
 
-nav a:hover {
-  color: #62c5ff;
-}
+    .logo {
+      color: var(--green);
+      font-weight: bold;
+    }
 
-.container {
-  max-width: 950px;
-  margin: auto;
-  padding: 25px;
-}
+    nav a {
+      color: var(--text);
+      margin-left: 18px;
+      font-size: 13px;
+    }
 
-section {
-  background: white;
-  padding: 28px;
-  margin: 22px 0;
-  border-radius: 12px;
-  box-shadow: 0 3px 12px rgba(0,0,0,0.04);
-}
+    main {
+      max-width: 1050px;
+      margin: auto;
+      padding: 35px 22px;
+    }
 
-h2 {
-  color: #173d60;
-  margin-bottom: 15px;
-}
+    .hero {
+      padding: 75px 0 60px;
+    }
 
-.project {
-  background: #f1f6fb;
-  border-left: 4px solid #1684c7;
-  padding: 18px;
-  margin: 16px 0;
-  border-radius: 5px;
-}
+    .terminal {
+      color: var(--green);
+      font-size: 15px;
+    }
 
-.project h3 {
-  color: #173d60;
-  margin-bottom: 7px;
-}
+    h1 {
+      font-size: clamp(34px, 6vw, 55px);
+      line-height: 1.2;
+      margin: 12px 0;
+    }
 
-.skills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
+    h2 {
+      color: var(--green);
+      font-size: 21px;
+      margin-bottom: 25px;
+    }
 
-.skills span {
-  background: #e4eff9;
-  color: #174d78;
-  padding: 7px 13px;
-  border-radius: 20px;
-  font-size: 14px;
-}
+    h3 {
+      color: var(--blue);
+    }
 
-footer {
-  background: #14283d;
-  color: white;
-  text-align: center;
-  padding: 25px;
-}
+    .subtitle {
+      color: var(--muted);
+      font-size: 19px;
+    }
 
-a {
-  color: #1684c7;
-}
+    .mission {
+      border-left: 3px solid var(--green);
+      padding-left: 18px;
+      margin-top: 28px;
+      color: var(--green);
+      font-size: 18px;
+    }
 
-@media(max-width: 600px) {
-  header h1 {
-    font-size: 28px;
-  }
+    section {
+      padding: 35px 0;
+      border-top: 1px solid var(--border);
+    }
 
-  nav a {
-    display: inline-block;
-    margin: 5px;
-  }
-}
-</style>
+    .project {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px;
+      margin-bottom: 18px;
+    }
+
+    .project p,
+    section p,
+    li {
+      color: var(--muted);
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skills span {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      color: var(--green);
+      padding: 8px 13px;
+      border-radius: 5px;
+      font-size: 13px;
+    }
+
+    pre {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px;
+      color: var(--green);
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 15px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        padding: 15px 5%;
+      }
+
+      nav {
+        align-items: flex-start;
+      }
+
+      nav div:last-child {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      nav a {
+        margin-left: 0;
+      }
+
+      main {
+        padding: 20px;
+      }
+
+      .hero {
+        padding: 50px 0;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
 <header>
-  <h1>Joshua Cabrales</h1>
-  <h2 style="color:#ffffff;">Software QA Engineer</h2>
-  <p>Quality Assurance | Functional Testing | Software Testing</p>
-  <p>Ensuring software quality through thorough testing and defect investigation.</p>
+  <nav>
+    <div class="logo">Joshua@QA:~$</div>
+    <div>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#tools">Skills</a>
+      <a href="#qa-showcase">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
 </header>
 
-<nav>
-  <a href="#about">About Me</a>
-  <a href="#skills">Skills</a>
-  <a href="#projects">Projects</a>
-  <a href="#contact">Contact</a>
-</nav>
+<main>
 
-<div class="container">
+  <section class="hero" style="border-top: none;">
+    <div class="terminal">root@joshua:~$ whoami</div>
 
-<section id="about">
-  <h2>About Me</h2>
-  <p>
-    Hello! I'm Joshua Cabrales, a Software QA professional
-    passionate about software quality, identifying defects,
-    validating business requirements, and ensuring reliable
-    application performance.
-  </p>
-  <p>
-    My testing interests include financial transactions,
-    payment processing, wallet validation, accounting ledger
-    verification, and user registration workflows.
-  </p>
-</section>
+    <h1>Joshua Cabrales</h1>
 
-<section id="skills">
-  <h2>Technical Skills</h2>
-  <div class="skills">
-    <span>Manual Testing</span>
-    <span>Functional Testing</span>
-    <span>Regression Testing</span>
-    <span>Test Case Design</span>
-    <span>Bug Reporting</span>
-    <span>Payment Testing</span>
-    <span>Ledger Testing</span>
-    <span>API Testing (Learning)</span>
-    <span>SQL (Learning)</span>
-    <span>Test Automation (Learning)</span>
-  </div>
-</section>
-
-<section id="projects">
-  <h2>QA Testing Projects</h2>
-
-  <div class="project">
-    <h3>01. Payment Gateway Testing</h3>
-    <p>
-      Testing deposit and withdrawal transactions,
-      payment status, wallet balance updates,
-      and transaction accuracy.
+    <p class="subtitle">
+      Software QA Engineer
     </p>
-    <p><strong>Focus:</strong> Functional Testing, Negative Testing,
-    Transaction Validation.</p>
-  </div>
 
-  <div class="project">
-    <h3>02. Financial Ledger Testing</h3>
+    <p>4+ Years Experience in Software Quality Assurance</p>
+
+    <h3>Specialized in:</h3>
+    <div class="skills">
+      <span>Financial Systems</span>
+      <span>Payment Processing</span>
+      <span>Wallet Validation</span>
+      <span>Ledger Testing</span>
+      <span>API Testing</span>
+      <span>Web & Mobile Testing</span>
+    </div>
+
+    <div class="mission">
+      Mission: Breaking software before users do.
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>&gt; cat about_me.txt</h2>
+
     <p>
-      Validating debit and credit entries, journal records,
-      wallet transactions, refunds, and revenue sweeps.
+      Software QA Engineer with over 4 years of experience in manual
+      and automation testing across web and mobile applications.
     </p>
-    <p><strong>Focus:</strong> Financial Validation,
-    Ledger Reconciliation, Data Accuracy.</p>
-  </div>
 
-  <div class="project">
-    <h3>03. Contest Transaction Testing</h3>
     <p>
-      Validating contest entries, winnings, refunds,
-      settlement results, and financial records.
+      Experienced in Functional Testing, Regression Testing,
+      Integration Testing, User Acceptance Testing (UAT),
+      and API Validation.
     </p>
-    <p><strong>Focus:</strong> Business Logic,
-    Transaction Verification, Regression Testing.</p>
-  </div>
 
-  <div class="project">
-    <h3>04. Registration and KYC Testing</h3>
     <p>
-      Testing new user registration, SMS OTP,
-      Email OTP, and identity verification workflows.
+      Specialized in validating financial transactions,
+      payment workflows, wallet systems, accounting ledgers,
+      registration flows, authentication, and business-critical
+      functionality.
     </p>
-    <p><strong>Focus:</strong> Functional Testing,
-    Authentication, Negative Testing.</p>
-  </div>
 
-</section>
+    <p>
+      Passionate about identifying defects, improving software quality,
+      and collaborating with Agile teams to deliver reliable products.
+    </p>
+  </section>
 
-<section id="contact">
-  <h2>Contact Me</h2>
-  <p>GitHub:
-    <a href="https://github.com/joshuacabrales">
-      github.com/joshuacabrales
-    </a>
-  </p>
-  <p>LinkedIn: Add your LinkedIn profile here</p>
-  <p>Email: Add your professional email here</p>
-</section>
+  <section id="experience">
+    <h2>&gt; history</h2>
 
-</div>
+    <div class="project">
+      <h3>[ MANULIFE ]</h3>
+      <p>
+        <strong>Software QA Engineer (Manual & Automation)</strong><br>
+        March 2024 – June 2025
+      </p>
+      <ul>
+        <li>Created and executed test cases for new and existing features.</li>
+        <li>Performed Functional, Regression, Integration, and UAT testing.</li>
+        <li>Developed and maintained automated test scripts.</li>
+        <li>Collaborated with Developers, Product Owners, SMEs, and Business Teams.</li>
+        <li>Investigated defects and verified fixes.</li>
+        <li>Participated in Scrum ceremonies and release validation.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <h3>[ FORTY DEGREES CELSIUS INC ]</h3>
+      <p>
+        <strong>Software QA Tester</strong><br>
+        December 2022 – March 2024
+      </p>
+      <ul>
+        <li>Created and executed test cases for web and mobile applications.</li>
+        <li>Performed Functional, Regression, Integration, and Exploratory testing.</li>
+        <li>Worked closely with developers to reproduce and troubleshoot defects.</li>
+        <li>Validated fixes and supported release testing activities.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <h3>[ TEST IO | UTEST | TESTBIRDS ]</h3>
+      <p>
+        <strong>Software Tester (Crowdtesting Platforms)</strong><br>
+        June 2022 – December 2022
+      </p>
+      <ul>
+        <li>Executed manual testing across web and mobile applications.</li>
+        <li>Performed functional, exploratory, and usability testing.</li>
+        <li>Documented defects with detailed reproduction steps.</li>
+        <li>Verified fixes and supported overall product quality.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="tools">
+    <h2>&gt; cat tech_stack.json</h2>
+    <div class="skills">
+      <span>Manual Testing</span>
+      <span>Functional Testing</span>
+      <span>Regression Testing</span>
+      <span>Integration Testing</span>
+      <span>UAT</span>
+      <span>Exploratory Testing</span>
+      <span>JIRA</span>
+      <span>TestRail</span>
+      <span>Xray</span>
+      <span>Postman</span>
+      <span>Selenium</span>
+      <span>Appium</span>
+      <span>SQL</span>
+    </div>
+  </section>
+
+  <section id="domains">
+    <h2>&gt; ls domains/</h2>
+    <div class="skills">
+      <span>Financial Systems</span>
+      <span>Payment Processing</span>
+      <span>Wallet Transactions</span>
+      <span>Accounting Ledger Validation</span>
+      <span>User Registration</span>
+      <span>Authentication</span>
+      <span>KYC Verification</span>
+      <span>Web Applications</span>
+      <span>Mobile Applications</span>
+      <span>Fantasy Sports Platforms</span>
+      <span>Insurance Applications</span>
+    </div>
+  </section>
+
+  <section id="qa-showcase">
+    <h2>&gt; ls qa_showcase/</h2>
+
+    <div class="project">
+      <h3>Bug Reports</h3>
+      <p>
+        Sample defect reports demonstrating issue analysis,
+        severity assessment, reproduction steps, expected results,
+        and actual results.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>Test Cases</h3>
+      <p>
+        Sample test cases covering registration,
+        authentication, payment processing,
+        wallets, and transaction validation.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>Test Plans</h3>
+      <p>
+        Example test plans including scope,
+        strategy, testing approach, execution,
+        and reporting.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>API Testing</h3>
+      <p>
+        Postman collections demonstrating API validation,
+        request testing, response verification,
+        and negative test scenarios.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>Automation Projects</h3>
+      <p>
+        Selenium and Appium automation projects
+        demonstrating automated web and mobile testing.
+      </p>
+    </div>
+  </section>
+
+  <section id="stats">
+    <h2>&gt; system_stats</h2>
+    <pre>
+Experience.............4+ Years
+
+Platforms Tested.......Web
+                       Android
+                       iOS
+
+Testing Types..........Functional
+                       Regression
+                       Integration
+                       UAT
+                       Exploratory
+
+Domains................Financial Systems
+                       Insurance
+                       Payments
+                       Fantasy Sports
+
+Status.................ACTIVE
+    </pre>
+  </section>
+
+  <section id="contact">
+    <h2>&gt; connect</h2>
+
+    <p>
+      GitHub:
+      <a href="https://github.com/joshuacabrales" target="_blank" rel="noopener noreferrer">
+        github.com/joshuacabrales
+      </a>
+    </p>
+
+    <p>
+      LinkedIn:
+      <a href="https://linkedin.com/in/joshua-cabrales-150930169/"
+         target="_blank" rel="noopener noreferrer">
+        linkedin.com/in/joshua-cabrales-150930169/
+      </a>
+    </p>
+
+    <p>
+      Email:
+      <a href="mailto:josh35274@gmail.com">
+        josh35274@gmail.com
+      </a>
+    </p>
+  </section>
+
+</main>
 
 <footer>
-  <p>© 2026 Joshua Cabrales | Software QA Portfolio</p>
-  <p>Built with GitHub Pages</p>
+  <p>© 2026 Joshua Cabrales | Software QA Engineer</p>
+  <p>Quality is not an accident. It is tested.</p>
 </footer>
 
 </body>
